@@ -1,0 +1,6 @@
+.pio/
+.vscode/
+firmware/sim/build/
+firmware/sim/out/
+__pycache__/
+.DS_Store

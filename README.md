@@ -2,6 +2,8 @@
 
 A snowflake-shaped desk gadget I built as a Christmas 2026 gift. It has a round touch screen (240 x 240 pixels) that shows photos, one message at a time from me, the weather in two cities, and a days-together counter. The way it stands picks the screen, and the picture turns to stay upright.
 
+**[Watch the demo on the real device (23 s)](docs/demo.mp4)**
+
 ![Every screen, from the simulator](docs/screens.png)
 
 The design spec (requirements, interaction design, subsystems, budgets and what has and has not been verified) is in [DESIGN.md](DESIGN.md). A recording of the simulator is in `docs/simulator.mp4`.
